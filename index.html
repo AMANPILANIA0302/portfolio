@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aman Pilania – Aspiring AI & ML Engineer</title>
+<meta name="claude:search" content="Personal portfolio of Aman Pilania, a computer science student aiming to be an AI and machine learning engineer. Pixel-art mountain valley hero, lowercase headings, pixel buttons. Separate pages for skills, projects like VIGILAI and ArcadeHub, certificates, about with resume download, and a get in touch page.">
+<meta name="description" content="Portfolio of Aman Pilania, aspiring AI Engineer and Machine Learning Engineer.">
+<meta property="og:title" content="Aman Pilania – Aspiring AI & ML Engineer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Pixelify+Sans:wght@500;700&display=swap">
+<style>
+:root{--bg:#fbfdff;--bg2:#eaf4fc;--tx:#10233a;--tx2:#5b6b7e;--ac:#2f6fe0;--onac:#fff;--ink:#10233a;--htx:#10233a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14122b;--bg2:#1f1c3d;--tx:#f1eefc;--tx2:#a9a4c9;--ac:#8fb2ff;--onac:#14122b;--ink:#f1eefc;--htx:#fff}}
+:root[data-theme="dark"]{--bg:#14122b;--bg2:#1f1c3d;--tx:#f1eefc;--tx2:#a9a4c9;--ac:#8fb2ff;--onac:#14122b;--ink:#f1eefc;--htx:#fff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+#ld{position:fixed;inset:0;z-index:50;background:#8cc8f5;color:#10233a;display:grid;place-content:center;gap:14px;text-align:center;font:700 22px "Pixelify Sans",ui-monospace,monospace;transition:opacity .5s}
+#ld i{display:block;height:10px;border:3px solid #10233a;position:relative;width:200px}#ld i::after{content:"";position:absolute;inset:0;background:#10233a;animation:ldb .7s steps(8) forwards}
+@keyframes ldb{from{right:100%}to{right:0}}#ld.h{opacity:0;pointer-events:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:3px solid var(--ink)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px clamp(20px,5vw,64px)}
+.logo{font:700 24px "Pixelify Sans",ui-monospace,monospace;text-transform:lowercase}
+nav{display:flex;gap:26px;align-items:center}
+nav a:not(.b){font-size:15px;font-weight:500;color:var(--tx2);text-transform:lowercase;padding:4px 0;border-bottom:3px solid transparent;transition:.15s}
+nav a:not(.b):hover,nav a.on{color:var(--tx);border-color:var(--ac)}
+#mb{display:none;background:var(--bg);border:3px solid var(--ink);color:var(--tx);padding:8px 14px;font:inherit;font-weight:600;min-height:44px;text-transform:lowercase}
+main{padding:0 clamp(20px,5vw,64px)}
+.v{display:none;padding:clamp(40px,7vw,88px) 0}.v.on{display:block;animation:in .4s ease both}
+.v.home{padding-top:0}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+h1,h2{margin:0;font-family:"Pixelify Sans",ui-monospace,Menlo,monospace;font-weight:700;line-height:1;letter-spacing:-.01em;text-transform:lowercase}
+h3{margin:0;font-size:clamp(22px,2.6vw,34px);font-weight:600;letter-spacing:-.02em;line-height:1.15}
+h1{font-size:clamp(46px,8vw,108px)}h2{font-size:clamp(36px,5.6vw,80px)}
+p{margin:0 0 1em;max-width:62ch}.mu{color:var(--tx2)}
+.b{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:3px solid var(--ink);background:var(--bg);color:var(--tx);box-shadow:4px 4px 0 var(--ink);font:600 16px Inter,sans-serif;text-transform:lowercase;cursor:pointer;transition:transform .1s,box-shadow .1s}
+.b:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}.b:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.b.p,nav a.b.on{background:var(--ac);color:var(--onac)}
+nav a.b{min-height:42px;padding:0 18px}
+.btns{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.hero{position:relative;margin:0 calc(-1*clamp(20px,5vw,64px));min-height:max(560px,calc(100vh - 66px));overflow:hidden;border-bottom:3px solid var(--ink);background:#8cc8f5}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;image-rendering:pixelated}
+.hero .tx{position:relative;color:#000;padding:clamp(32px,5vw,64px) clamp(20px,5vw,64px) 0;max-width:900px}.hero h1{font-size:clamp(44px,7vw,92px)}
+.hero .tx p{font-size:clamp(17px,2vw,22px);font-weight:500;color:#000}.hero .b{color:#10233a;background:#fff;border-color:#10233a;box-shadow:4px 4px 0 #10233a}.hero .b.p{background:#10233a;color:#fff}.hero+.sec{border-top:0}
+.sec{padding:clamp(56px,8vw,104px) 0;border-top:3px solid var(--ink)}.v.home .sec:first-of-type{border-top:0}
+.two{align-items:start;display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(24px,5vw,80px)}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{font-size:14px;font-weight:500;border:2px solid var(--ink);padding:3px 12px;background:var(--bg2)}
+.proj{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(24px,5vw,72px);align-items:center;margin:clamp(48px,7vw,96px) 0}
+.proj:nth-child(even){grid-template-columns:1fr 1.4fr}.proj:nth-child(even) .pv{order:2}
+.pv{aspect-ratio:1.9/1;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);overflow:hidden;background:var(--bg2);transition:transform .2s}
+.pv:hover{transform:translate(-3px,-3px)}.pv img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.lk{display:flex;gap:20px;flex-wrap:wrap;margin-top:8px}
+.lk a,.ul{border-bottom:3px solid var(--ac);font-weight:600}
+details{margin:12px 0;border-top:2px solid var(--ink);padding-top:12px}summary{cursor:pointer;font-weight:600}
+details ul{padding-left:20px;color:var(--tx2)}
+.cat{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:32px 0;border-top:3px solid var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;gap:10px;align-items:center;padding:8px 14px;border:2px solid var(--ink);background:var(--bg2);transition:.15s;font-weight:500}
+.chip:hover{background:var(--ac);color:var(--onac);transform:translateY(-2px)}
+.chip svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;flex:none}
+.cert{display:grid;grid-template-columns:1fr auto;gap:32px;padding:32px 0;border-top:3px solid var(--ink);align-items:start}
+.tl{border-left:3px solid var(--ink);margin-left:6px;padding-left:28px}
+.tl>div{position:relative;padding-bottom:36px}.tl>div::before{content:"";position:absolute;left:-38px;top:8px;width:13px;height:13px;background:var(--ac);border:3px solid var(--ink)}
+.fxp{position:relative;max-width:380px;aspect-ratio:4/5;margin:0 16px 36px 0;perspective:900px}
+.fxp::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:3px solid var(--ink);transition:transform .4s}
+.fxp:hover::before{transform:translate(6px,6px)}
+.fxp img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block;background:var(--bg2);border:3px solid var(--ink);filter:grayscale(1) contrast(1.05);transition:filter .6s,transform .25s ease-out;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.fxp:hover img{filter:none}@media(hover:none){.fxp img{filter:none}}
+.v.on .fxp img{animation:rev 1s steps(14) both}
+@keyframes rev{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.rows a{flex-wrap:wrap;display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-top:3px solid var(--ink);font-size:clamp(20px,3.4vw,40px);font-weight:600;letter-spacing:-.02em;overflow-wrap:anywhere;transition:.15s}
+.rows a:hover{color:var(--ac);padding-left:12px}.rows{border-bottom:3px solid var(--ink)}
+.ftart{border-top:3px solid var(--ink);height:clamp(150px,24vw,280px);background:#b95d8a}
+.ftart canvas{width:100%;height:100%;display:block;object-fit:cover;object-position:center 62%;image-rendering:pixelated}
+footer{border-top:3px solid var(--ink);padding:24px clamp(20px,5vw,64px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:15px;color:var(--tx2);text-transform:lowercase}
+footer div{display:flex;gap:20px;flex-wrap:wrap}footer a:hover{color:var(--ac)}
+@media(max-width:980px){
+ #mb{display:block}
+ .hero{min-height:0;display:flex;flex-direction:column}.hero .tx{order:-1;padding-bottom:28px}.hero canvas{position:relative;display:block;height:300px;flex:none}
+ nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;align-items:stretch;gap:0;padding:8px clamp(20px,5vw,64px) 20px;border-bottom:3px solid var(--ink)}
+ nav.open{display:flex}nav a:not(.b){padding:14px 0;font-size:20px}nav a.b{margin-top:12px;justify-content:center}
+ .two,.proj,.proj:nth-child(even),.cat,.cert{grid-template-columns:1fr}.proj:nth-child(even) .pv{order:0}
+}
+</style>
+</head>
+<body>
+<div id="ld" role="status">loading world<i></i></div>
+<header><div class="bar">
+<a class="logo" href="#home">aman pilania</a>
+<button id="mb" aria-expanded="false" aria-controls="nv">menu</button>
+<nav id="nv" aria-label="Main">
+<a href="#home">home</a><a href="#skills">skills</a><a href="#projects">projects</a><a href="#certificates">certificates</a><a href="#about">about</a><a class="b" href="#contact">get in touch</a>
+</nav></div></header>
+
+<main>
+<!-- HOME -->
+<section class="v home" id="v-home" aria-label="Home">
+ <div class="hero">
+  <canvas id="hc" role="img" aria-label="Pixel-art mountain valley with snowy peaks, a waterfall and a green meadow"></canvas>
+  <div class="tx">
+   <h1>hey, i’m aman.</h1>
+   <p style="margin-top:20px">aspiring ai &amp; machine learning engineer. i build intelligent systems and explore what’s possible with ai.</p>
+   <div class="btns"><a class="b p" href="#projects">see my work</a><a class="b" href="#contact">get in touch</a></div>
+  </div>
+ </div>
+ <div class="sec two">
+  <h2>a little about what i do.</h2>
+  <div><p>I’m a Computer Science and Engineering student with a strong interest in Artificial Intelligence and Machine Learning. I explore the intersection of AI, machine learning and software engineering to develop intelligent solutions for real-world challenges.</p>
+  <p class="mu">I enjoy transforming technical concepts into practical projects and continuously learning emerging technologies.</p></div>
+ </div>
+ <div class="sec"><h2 style="font-size:clamp(30px,4.4vw,60px);margin-bottom:28px">what i’m into</h2>
+  <div class="tags" style="gap:12px"><span class="tag">Computer Vision</span><span class="tag">Deep Learning</span><span class="tag">NLP</span><span class="tag">Generative AI</span><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">AI Agents</span></div></div>
+ <div class="sec"><h2>have an idea?<br>get in touch.</h2>
+  <p class="mu" style="margin-top:20px">Have an interesting idea, project, or opportunity? Let’s connect.</p>
+  <div class="btns"><a class="b p" href="#contact">get in touch</a></div></div>
+</section>
+
+<!-- SKILLS -->
+<section class="v" id="v-skills" aria-label="Skills">
+ <h2>skills</h2><p class="mu" style="margin-top:20px">What I use and study. No ratings, just the toolkit.</p>
+ <div id="skill-list" style="margin-top:48px"></div>
+</section>
+
+<!-- PROJECTS -->
+<section class="v" id="v-projects" aria-label="Projects">
+ <h2>projects</h2><p class="mu" style="margin-top:20px">Screenshots are from the running apps.</p>
+ <div id="proj-list"></div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="v" id="v-certificates" aria-label="Certificates">
+ <h2>certificates</h2><div id="cert-list" style="margin-top:48px"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="v" id="v-about" aria-label="About">
+ <h2>a bit about me</h2>
+ <div class="two" style="margin-top:56px">
+  <div class="fxp" id="fxp"><img data-photo alt="Portrait of Aman Pilania in a dark blazer and white shirt" width="560" height="700"></div>
+  <div><h3 style="margin-bottom:16px">Curiosity drives everything I build.</h3>
+  <p>I am Aman Pilania, a Computer Science and Engineering student at Lovely Professional University.</p>
+  <p>I am interested in understanding how intelligent systems work and how Artificial Intelligence can be applied to solve practical problems.</p>
+  <p>My interests include Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, and Generative AI.</p>
+  <p class="mu">Through academic learning and independent projects, I continue to develop my technical knowledge and practical problem-solving abilities.</p>
+  <div class="btns"><a class="b p" id="cv" href="assets/Aman_Pilania_Resume.pdf" download>download resume (pdf)</a></div></div>
+ </div>
+ <div class="sec"><h2 style="font-size:clamp(30px,4.4vw,60px);margin-bottom:36px">education</h2><div class="tl" id="edu"></div></div>
+ <div class="sec two"><h2 style="font-size:clamp(30px,4.4vw,60px)">co-curricular</h2>
+  <div><h3>Event Coordinator, VentureSpace</h3><p class="mu" style="margin-top:6px">February–March 2024</p>
+  <ul class="mu" style="padding-left:20px"><li>Coordinated and supported major technical events including <a class="ul" href="https://drive.google.com/file/d/1daygxQ_FiVxNC6Pk3aO4kjrGNNRls5Dc/view?usp=sharing" target="_blank" rel="noopener">Chakravyuh</a> (Capture The Flag) and <a class="ul" href="https://drive.google.com/file/d/1kDsAfkLCOnn8OOpCE1A2KtbkBAIeAckh/view" target="_blank" rel="noopener">Trinetra</a>, ensuring smooth execution and participant engagement.</li><li>Handled on-ground responsibilities such as capturing event highlights and maintaining event documentation.</li></ul></div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="v" id="v-contact" aria-label="Get in touch">
+ <h2>building something?<br>get in touch.</h2>
+ <p class="mu" style="margin-top:24px">Whether it’s an interesting project, a collaboration, or an opportunity to connect, feel free to reach out.</p>
+ <div class="btns" style="margin-bottom:40px"><button class="b p" id="copy">copy email</button><span id="cm" class="mu" role="status"></span></div>
+ <div class="rows">
+  <a href="mailto:iamanpilaniya@gmail.com"><span>email</span><span>iamanpilaniya@gmail.com</span></a>
+  <a href="https://www.linkedin.com/in/aman-pilania-446816292/" target="_blank" rel="noopener"><span>linkedin</span><span>aman-pilania</span></a>
+  <a href="https://github.com/AMANPILANIA0302" target="_blank" rel="noopener"><span>github</span><span>AMANPILANIA0302</span></a>
+  <a href="tel:+918852990302"><span>mobile</span><span>+91-8852990302</span></a>
+ </div>
+</section>
+</main>
+
+<div class="ftart"><canvas id="fc" role="img" aria-label="Pixel-art valley at sunset"></canvas></div>
+<footer>
+ <span>© <span id="yr"></span></span>
+ <div><a href="https://github.com/AMANPILANIA0302" target="_blank" rel="noopener">github</a><a href="https://www.linkedin.com/in/aman-pilania-446816292/" target="_blank" rel="noopener">linkedin</a><a href="mailto:iamanpilaniya@gmail.com">email</a><a href="#home">back to top</a></div>
+</footer>
+
+<script>
+const PHOTO="assets/photo.jpg",IMG={a:"assets/arcadehub.jpg",v:"assets/vigilai.jpg"},CV="";
+document.querySelectorAll('[data-photo]').forEach(i=>i.src=PHOTO);
+/* pixel valley */
+const PAL={day:{sk:['#8cc8f5','#9fd2f7','#b3dcf9','#c8e6fb','#dcf1fd','#eef9ff'],sun:'#fff7c2',cl:'#ffffff',m1:'#9db7d6',m2:'#6f8fb5',sn:'#f4f9ff',sn2:'#cfe0f2',rk:'#6b6f7a',rk2:'#52565f',g:'#7fcf6a',g2:'#5fb552',t:'#2f7d4a',t2:'#236038',w:'#8fd6ff',f:['#ffe14d','#ff7a9c','#ffffff']},
+dusk:{sk:['#2b2a5c','#4a3a7a','#7a4b8a','#b95d8a','#e8826f','#f7b26a'],sun:'#ffd98a',cl:'#e89aa0',m1:'#6a5a9a',m2:'#463e78',sn:'#f3d4d9',sn2:'#c79ab3',rk:'#3b3555',rk2:'#2b2745',g:'#3f7f5a',g2:'#2f6648',t:'#1f4a3c',t2:'#163629',w:'#9fc8f0',f:['#ffd166','#ff8fab','#ffffff']}};
+function paint(cv,name,seed){const W=256,H=128,P=PAL[name],x=cv.getContext('2d');cv.width=W;cv.height=H;let s=seed;const r=()=>(s=s*16807%2147483647)/2147483647,ph=seed*.37;
+ const px=(a,b,c)=>{x.fillStyle=c;x.fillRect(a|0,b|0,1,1)},hz=Math.floor(H*.74);
+ for(let y=0;y<H;y++)for(let a=0;a<W;a++)px(a,y,P.sk[Math.min(5,Math.floor(y/hz*6))]);
+ for(let dy=-7;dy<=7;dy++)for(let dx=-7;dx<=7;dx++)if(dx*dx+dy*dy<=49)px(204+dx,24+dy,P.sun);
+ [[40,20,10],[120,14,13],[172,46,9],[232,58,8],[80,48,8]].forEach(([cx,cy,w])=>{for(let i=-w;i<=w;i++){const h=Math.round(2.5*Math.sqrt(1-i*i/(w*w)));for(let j=-h;j<=h;j++)px(cx+i,cy+j,P.cl)}});
+ const rg=(a,b,m,f,p)=>b-m*(.4+.6*a/W)*(.55+.3*Math.sin(a*f+p)+.15*Math.sin(a*f*2.7+p*2));
+ [[hz-4,44,.03,ph,P.m1,hz-30],[hz+4,32,.045,ph+2,P.m2,hz-20]].forEach(([b,m,f,p,c,sl])=>{for(let a=0;a<W;a++){const t=Math.max(6,Math.floor(rg(a,b,m,f,p)));for(let y=t;y<hz+12;y++){const sn=t<sl&&y<t+4+Math.floor(3*Math.sin(a*.8)+3);px(a,y,sn?((a+y)%5==0?P.sn2:P.sn):c)}}});
+ const cliff=(a0,a1,top)=>{for(let a=a0;a<a1;a++){const t=top(a);for(let y=t;y<hz+12;y++)px(a,y,(a*7+y*3)%11<2||a%5==0?P.rk2:P.rk);px(a,t,P.g);px(a,t+1,P.g2)}};
+ cliff(0,40,a=>a<32?64:64+(a-32)*3);cliff(214,256,a=>a>=228?24:24+(228-a)*2);
+ for(let y=68;y<hz+12;y++){px(14,y,P.w);px(15,y,P.w);if(r()<.5)px(13+Math.floor(r()*4),y,'#fff')}for(let a=8;a<22;a++)if(r()<.7)px(a,hz+11-Math.floor(r()*3),'#fff');
+ for(let y=hz+8;y<H;y++)for(let a=0;a<W;a++)px(a,y,r()<.22?P.g2:P.g);
+ [70,88,104,138,158,180,196].forEach(tx=>{const by=hz+14+Math.floor(r()*8);for(let k=0;k<16;k++){const hw=Math.floor(k/2.2)+1;for(let i=-hw;i<=hw;i++)px(tx+i,by-16+k,(i+k)%4==0?P.t2:P.t)}px(tx,by,'#5a3a22');px(tx,by+1,'#5a3a22')});
+ for(let i=0;i<70;i++)px(Math.floor(r()*W),hz+10+Math.floor(r()*(H-hz-10)),P.f[Math.floor(r()*3)])}
+paint(document.getElementById('hc'),'day',11);paint(document.getElementById('fc'),'dusk',23);
+
+const ico={code:'<path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/>',brain:'<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>',db:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',cs:'<rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/>',heart:'<path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>'};
+const skills=[
+["Programming languages","code",["C/C++","Python","Java"]],
+["Frameworks and libraries","code",["Pandas","NumPy","Matplotlib","OpenCV","FastAPI","PyTorch","Scikit-learn"]],
+["AI and machine learning","brain",["Generative AI","Large Language Models (LLMs)","Retrieval-Augmented Generation (RAG)","AI Agents","TensorFlow","Computer Vision","Natural Language Processing (NLP)"]],
+["Databases","db",["PostgreSQL","MySQL"]],
+["Core computer science","cs",["Data Structures and Algorithms","Database Management Systems","Operating Systems","Computer Networks"]],
+["Soft skills","heart",["Adaptability","Analytical Skills","Patience"]]];
+const chip=(t,i)=>`<span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true">${ico[i]}</svg>${t}</span>`;
+document.getElementById('skill-list').innerHTML=skills.map(s=>`<div class="cat"><h3>${s[0]}</h3><div class="chips">${s[2].map(x=>chip(x,s[1])).join('')}</div></div>`).join('');
+
+/* Edit this array to update projects. Leave a link empty to hide it. */
+const projects=[
+{full:"VIGILAI – DINOv3-Based Intelligent Video Anomaly Detection System",cat:"Computer vision",date:"December 2026",
+ desc:"Developed an AI-based surveillance video analysis system using DINOv3 to detect and classify abnormal activities in recorded footage.",
+ tech:["Python","PyTorch","DINOv3","OpenCV","Hugging Face Transformers","BiLSTM","Grad-CAM"],
+ features:["Implemented DINOv3 feature extraction.","Combined BiLSTM with temporal attention.","Developed hierarchical classification.","Integrated Grad-CAM for visual explainability."],
+ results:["Accuracy: 88.97%","ROC-AUC: 95.74%","Dataset: UCF-Crime test set"],
+ githubUrl:"https://github.com/AMANPILANIA0302/Anamoly-detection-system",
+ liveUrl:"https://anamoly-detection-system-m3dlykp99nybpf3sk5fjq5.streamlit.app/",img:"v",alt:"VIGILAI Streamlit app showing an anomaly score gauge of 98.8% and class probability charts"},
+{full:"ArcadeHub – Browser-Based Gaming Platform",cat:"Web platform",date:"December 2026",
+ desc:"Developed a browser-based gaming platform featuring six categories, including puzzles, memory, strategy, retro arcade, and racing games.",
+ tech:[],
+ features:["Responsive interfaces.","Dedicated game pages.","Game search.","Featured slideshow.","Category-based navigation.","Interactive gameplay.","Favorites.","Local progress tracking.","Modular architecture designed for future expansion to 100 games."],
+ results:[],githubUrl:"https://github.com/AMANPILANIA0302/ARCADE",liveUrl:"",img:"a",alt:"ArcadeHub home page with a featured 2048 slideshow, search bar and category navigation"}];
+const link=(u,t)=>u?`<a href="${u}" target="_blank" rel="noopener">${t}</a>`:'';
+document.getElementById('proj-list').innerHTML=projects.map(p=>`<article class="proj"><div class="pv"><img src="${IMG[p.img]}" alt="${p.alt}" loading="lazy"></div><div>
+<p class="mu" style="margin-bottom:8px">${p.cat}, ${p.date}</p><h3>${p.full}</h3><p style="margin-top:16px">${p.desc}</p>
+${p.tech.length?`<div class="tags" style="margin:16px 0">${p.tech.map(t=>`<span class="tag">${t}</span>`).join('')}</div>`:''}
+<details><summary>more details</summary><ul>${p.features.map(f=>`<li>${f}</li>`).join('')}</ul>${p.results.length?`<p><b>Results</b></p><ul>${p.results.map(f=>`<li>${f}</li>`).join('')}</ul>`:''}</details>
+<div class="lk">${link(p.githubUrl,'github repository')}${link(p.liveUrl,'live demo')}</div></div></article>`).join('');
+
+const certs=[
+{n:"Cloud Computing",o:"NPTEL",d:"November 2025",v:"https://drive.google.com/file/d/12P7-IMT4tZQLhRmNIDoXOQhUVhxiHlPr/view?usp=share_link"},
+{n:"Unrevealing Basic Python towards ML/AI",o:"CSE Pathshala",d:"March 2024",v:"https://drive.google.com/file/d/135I4hwcp4TskeoM5VoakR3yVRCuaRslT/view?usp=share_link"},
+{n:"Think Design Prototype",o:"Lovely Professional University",d:"June–July 2025 (training course)",v:"https://drive.google.com/file/d/18ThObLudW0T1gOycVgepSW-nbuMo9XnL/view?usp=sharing",
+ x:["Gained practical experience in Design Thinking methodology, including understanding user needs, ideation, prototyping, and testing.","Learned to create interactive UI/UX prototypes using Figma for web and mobile applications.","Developed skills in user research, wireframing, and visual design principles.","Strengthened problem-solving and creative thinking for human-centred design solutions."]}];
+document.getElementById('cert-list').innerHTML=certs.map(c=>`<div class="cert"><div><h3>${c.n}</h3><p class="mu" style="margin-top:8px">${c.o}, ${c.d}</p>${c.x?`<ul class="mu" style="padding-left:20px">${c.x.map(i=>`<li>${i}</li>`).join('')}</ul>`:''}</div><a class="b" href="${c.v}" target="_blank" rel="noopener">view certificate</a></div>`).join('');
+
+const edu=[["Sanskar International School","Matriculation","April 2019 – March 2020","90%, Sikar, Rajasthan"],
+["Prince Academy of Higher Education","Intermediate","April 2021 – March 2022","89%, Sikar, Rajasthan"],
+["Lovely Professional University","Bachelor of Technology, Computer Science and Engineering","August 2023 – Present","CGPA 6.9, Punjab, India"]];
+document.getElementById('edu').innerHTML=edu.map(e=>`<div><h3>${e[0]}</h3><p style="margin:6px 0 0">${e[1]}</p><p class="mu" style="margin:0">${e[2]}<br>${e[3]}</p></div>`).join('');
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+const views=['home','skills','projects','certificates','about','contact'];
+function route(){const h=(location.hash||'#home').slice(1);const k=views.includes(h)?h:'home';
+ views.forEach(v=>document.getElementById('v-'+v).classList.toggle('on',v===k));
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+k));
+ document.title=k==='home'?'Aman Pilania – Aspiring AI & ML Engineer':(k==='contact'?'Get in touch':k[0].toUpperCase()+k.slice(1))+' – Aman Pilania';
+ document.getElementById('nv').classList.remove('open');document.getElementById('mb').setAttribute('aria-expanded','false');
+ window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+const mb=document.getElementById('mb');mb.onclick=()=>{const o=document.getElementById('nv').classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+document.getElementById('copy').onclick=async()=>{const m=document.getElementById('cm');try{await navigator.clipboard.writeText('iamanpilaniya@gmail.com');m.textContent='Email copied.'}catch(e){m.textContent='Copy failed. Select the address below instead.'}};
+(function(){const f=document.getElementById('fxp'),i=f.querySelector('img');
+f.addEventListener('pointermove',e=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const r=f.getBoundingClientRect();i.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*8+'deg');i.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*8+'deg')});
+f.addEventListener('pointerleave',()=>{i.style.setProperty('--rx','0deg');i.style.setProperty('--ry','0deg')})})();
+/* Resume: in claude.ai the downloads capability saves the embedded PDF; hosted elsewhere the link downloads the PDF file. */
+document.getElementById('cv').addEventListener('click',async e=>{
+ try{const d=window.claude&&await claude.use('downloads');if(d){e.preventDefault();const b=Uint8Array.from(atob(CV),c=>c.charCodeAt(0));await d.save({filename:'Aman_Pilania_Resume.pdf',data:new Blob([b],{type:'application/pdf'})})}}catch(x){}
+});
+const ld=document.getElementById('ld');setTimeout(()=>{ld.classList.add('h');setTimeout(()=>ld.remove(),600)},matchMedia('(prefers-reduced-motion:reduce)').matches?0:800);
+</script>
+</body>
+</html>
